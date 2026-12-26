@@ -1,0 +1,21 @@
+{
+  "name": "vajb-senke-tamnice",
+  "version": "1.0.0",
+  "description": "Viteška balkanska avantura u three.js (izometrijski ARPG): pet nivoa iz semena, četiri bossa sa tačnim taktovima, tri klase, HUD na srpskom, alati za proveru i snimanje kadrova.",
+  "author": {
+    "name": "Vajb Kodiranje",
+    "url": "https://vajbkodiranje.com"
+  },
+  "homepage": "https://vajbkodiranje.com",
+  "repository": "https://github.com/lakarijeprvovencani/vajb-senke-tamnice-skill",
+  "license": "MIT",
+  "keywords": [
+    "three.js",
+    "3d",
+    "game",
+    "arpg",
+    "procedural",
+    "boss-fight",
+    "srpski"
+  ]
+}

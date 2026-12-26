@@ -1,0 +1,29 @@
+{
+  "name": "vajbkodiranje",
+  "owner": {
+    "name": "Vajb Kodiranje",
+    "url": "https://vajbkodiranje.com"
+  },
+  "metadata": {
+    "description": "Claude Code skillovi od Vajb Kodiranja.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "vajb-senke-tamnice",
+      "source": "./plugins/vajb-senke-tamnice",
+      "description": "Viteška balkanska avantura u three.js (izometrijski ARPG): pet nivoa iz semena, četiri bossa sa tačnim taktovima, tri klase, HUD na srpskom, alati za proveru i snimanje kadrova.",
+      "version": "1.0.0",
+      "category": "design",
+      "keywords": [
+        "three.js",
+        "3d",
+        "game",
+        "arpg",
+        "procedural",
+        "boss-fight",
+        "srpski"
+      ]
+    }
+  ]
+}

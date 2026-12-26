@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+*.log
+.netlify/
+kadrovi/
+igranje/
+tlocrti/
+lose-*.svg
+CLAUDE_PROMPT.md
+feature-checklist.md

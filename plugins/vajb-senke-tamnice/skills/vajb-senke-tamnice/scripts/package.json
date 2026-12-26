@@ -1,0 +1,13 @@
+{
+  "name": "senke-tamnice-alati",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "replay": "node replay.mjs",
+    "test": "node --test testovi/*.test.mjs",
+    "spratovi": "node spratovi.mjs",
+    "kadrovi": "node pregled/kadrovi.mjs",
+    "igranje": "node pregled/igranje.mjs"
+  },
+  "devDependencies": { "playwright-core": "^1.50.0" }
+}
